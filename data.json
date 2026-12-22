@@ -13,7 +13,6 @@
     { "name": "Bash / Shell", "level": 55 },
     { "name": "Supervision (Zabbix, Prometheus,Grafana)", "level": 55 },
     { "name": "Python", "level": 45 },
-    { "name": "HTML, CSS & JavaScript", "level": 70 }
   ],
   "projects": [
     {
