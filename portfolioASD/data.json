@@ -1,0 +1,41 @@
+{
+  "profile": {
+    "name": "Jean Jean Marie",
+    "intro": "Administrateur systèmes junior en formation DevOps. J’automatise, je supervise et je documente des environnements Linux et Windows.",
+    "about": "Après un parcours en analyse de données et en coordination d’équipes, je me spécialise dans l’administration des systèmes et le DevOps. Titulaire du titre TSSR, je me forme au niveau 6 et je recherche un stage pour mettre en pratique l’automatisation, la supervision et la gestion des accès.",
+    "contactText": "Vous proposez un stage en administration système ou DevOps ? Contactez-moi.",
+    "email": "contact@example.com"
+  },
+  "skills": [
+    { "name": "Linux (Debian, Ubuntu, Red Hat)", "level": 70 },
+    { "name": "Windows Server & Active Directory", "level": 60 },
+    { "name": "Ansible & Jinja2", "level": 60 },
+    { "name": "Bash / Shell", "level": 55 },
+    { "name": "Supervision (Zabbix, Prometheus,Grafana)", "level": 55 },
+    { "name": "Python", "level": 45 },
+    { "name": "HTML, CSS & JavaScript", "level": 70 }
+  ],
+  "projects": [
+    {
+      "title": "Générateur de playbooks Ansible",
+      "description": "Génération de playbooks Ansible à partir de données avec Python et Jinja2, pour éviter les configurations répétitives.",
+      "technologies": ["Python", "Ansible", "Jinja2"],
+      "symbol": "AUT",
+      "link": "https://github.com/"
+    },
+    {
+      "title": "Tableau de bord système",
+      "description": "Interface web synthétique pour visualiser des indicateurs système.",
+      "technologies": ["HTML", "CSS", "UI"],
+      "symbol": "SYS",
+      "link": "https://github.com/"
+    },
+    {
+      "title": "Site vitrine responsive",
+      "description": "Site adapté au mobile et à l’ordinateur, avec un design néon.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "symbol": "WEB",
+      "link": "https://github.com/"
+    }
+  ]
+}
