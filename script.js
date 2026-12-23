@@ -3,16 +3,30 @@ async function loadPortfolio() {
 
   try {
     const response = await fetch("data.json");
-    if (!response.ok) throw new Error("Impossible de charger data.json");
+
+    if (!response.ok) {
+      throw new Error("Impossible de charger data.json");
+    }
+
     const data = await response.json();
 
-    document.title = `${data.profile.name} | Administrateur Système DevOps`;
-    document.getElementById("intro").textContent = data.profile.intro;
-    document.getElementById("about-description").textContent = data.profile.about;
-    document.getElementById("contact-text").textContent = data.profile.contactText;
-    document.getElementById("email-link").href = `mailto:${data.profile.email}`;
-    document.getElementById("project-count").textContent = String(data.projects.length).padStart(2, "0");
-    document.getElementById("skill-count").textContent = String(data.skills.length).padStart(2, "0");
+    document.title =
+      `${data.profile.name} | Administrateur Système DevOps`;
+
+    document.getElementById("intro").textContent =
+      data.profile.intro;
+
+    document.getElementById("about-description").textContent =
+      data.profile.about;
+
+    document.getElementById("contact-text").textContent =
+      data.profile.contactText;
+
+    document.getElementById("project-count").textContent =
+      String(data.projects.length).padStart(2, "0");
+
+    document.getElementById("skill-count").textContent =
+      String(data.skills.length).padStart(2, "0");
 
     const tags = document.getElementById("skill-tags");
     tags.innerHTML = data.skills.map(skill => `<span>${escapeHTML(skill.name)}</span>`).join("");
