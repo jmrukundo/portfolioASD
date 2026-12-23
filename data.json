@@ -11,7 +11,7 @@
     { "name": "Windows Server & Active Directory", "level": 60 },
     { "name": "Ansible & Jinja2", "level": 60 },
     { "name": "Bash / Shell", "level": 55 },
-    { "name": "Supervision (Zabbix, Prometheus,Grafana)", "level": 55 },
+    { "name": "Supervision (Zabbix, Prometheus, Grafana)", "level": 55 },
     { "name": "Python", "level": 45 },
     { "name": "HTML, CSS & JavaScript", "level": 70 }
   ],
@@ -21,21 +21,35 @@
       "description": "Génération de playbooks Ansible à partir de données avec Python et Jinja2, pour éviter les configurations répétitives.",
       "technologies": ["Python", "Ansible", "Jinja2"],
       "symbol": "AUT",
-      "link": "https://github.com/"
+      "link": "https://github.com"
     },
     {
       "title": "Tableau de bord système",
       "description": "Interface web synthétique pour visualiser des indicateurs système.",
       "technologies": ["HTML", "CSS", "UI"],
       "symbol": "SYS",
-      "link": "https://github.com/"
+      "link": "https://github.com"
     },
     {
-      "title": "Site vitrine responsive",
-      "description": "Site adapté au mobile et à l’ordinateur, avec un design néon.",
-      "technologies": ["HTML", "CSS", "JavaScript"],
-      "symbol": "WEB",
-      "link": "https://github.com/"
+      "title": "Automatisation de Sauvegardes",
+      "description": "Sauvegardes incrémentales automatisées vers un NAS via Bash, rsync et cron, avec journalisation et vérification d'intégrité.",
+      "technologies": ["Linux", "Bash", "rsync", "NAS"],
+      "symbol": "AUTBA",
+      "link": "https://github.com"
+    },
+    {
+      "title": "Linux Server Monitoring",
+      "description": "Supervision automatisée de machines virtuelles Ubuntu et Rocky Linux sous VMware : CPU, RAM, disque, services systemd et rapports système.",
+      "technologies": ["Linux", "Bash", "Monitoring", "VMware"],
+      "symbol": "SUI",
+      "link": "https://github.com"
+    },
+    {
+      "title": "Linux Server Hardening",
+      "description": "Automatisation du durcissement de serveurs Ubuntu et Rocky Linux dans mon homelab VMware : sécurisation SSH, UFW/Firewalld et Fail2ban.",
+      "technologies": ["Linux", "Bash", "SSH", "VMware"],
+      "symbol": "CYB",
+      "link": "https://github.com"
     }
   ]
 }
