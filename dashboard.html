@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard DevOps | Jean Marie</title>
+
+<style>
+:root {
+  --bg: #060816;
+  --panel: #10172e;
+  --cyan: #00e5ff;
+  --purple: #a855f7;
+  --text: #eef2ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 25px;
+  text-align: center;
+  border-bottom: 1px solid #283450;
+}
+
+h1 {
+  color: var(--cyan);
+}
+
+.notice {
+  color: #fcd34d;
+  font-size: 14px;
+}
+
+.dashboard {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: var(--panel);
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #283450;
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-top: 0;
+}
+
+.value {
+  font-size: 36px;
+  color: var(--cyan);
+  font-weight: bold;
+}
+
+.progress {
+  width: 100%;
+  height: 10px;
+  background: #24314a;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.bar {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--cyan),
+    var(--purple)
+  );
+  transition: width 0.5s;
+}
+
+.status {
+  margin: 15px 0;
+}
+
+.online {
+  color: #43f7b2;
+}
+
+.offline {
+  color: #ff6b6b;
+}
+
+button, .back {
+  background: var(--cyan);
+  color: #06101a;
+  border: 0;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:hover, .back:hover {
+  background: #75a5ff;
+}
+
+.actions {
+  text-align: center;
+  margin: 20px;
+}
+
+@media (max-width: 800px) {
+  .dashboard {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🖥️ Dashboard de supervision DevOps</h1>
+  <p>Laboratoire Linux / Windows</p>
+  <p class="notice">
+    Mode démonstration : données simulées
+  </p>
+</header>
+
+<main class="dashboard">
+
+  <section class="card">
+    <h2>Utilisation CPU</h2>
+    <div class="value" id="cpu">35%</div>
+    <div class="progress">
+      <div class="bar" id="cpu-bar" style="width:35%"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Mémoire RAM</h2>
+    <div class="value" id="ram">62%</div>
+    <div class="progress">
+      <div class="bar" id="ram-bar" style="width:62%"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Espace disque</h2>
+    <div class="value" id="disk">48%</div>
+    <div class="progress">
+      <div class="bar" id="disk-bar" style="width:48%"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Services Linux</h2>
+
+    <p class="status">
+      SSH : <strong class="online">● Actif</strong>
+    </p>
+
+    <p class="status">
+      Nginx : <strong class="online">● Actif</strong>
+    </p>
+
+    <p class="status">
+      Docker : <strong class="online">● Actif</strong>
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Disponibilité des serveurs</h2>
+
+    <p class="status">
+      Linux Server :
+      <strong class="online">● En ligne</strong>
+    </p>
+
+    <p class="status">
+      Windows Server :
+      <strong class="online">● En ligne</strong>
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Simulation</h2>
+    <p>Actualiser les métriques fictives.</p>
+    <button type="button" id="refresh">
+      Actualiser
+    </button>
+  </section>
+
+</main>
+
+<div class="actions">
+  <a class="back" href="index.html">
+    ← Retour au portfolio
+  </a>
+</div>
+
+<script>
+function randomPercent(min, max) {
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+function updateMetric(id, value) {
+  document.getElementById(id).textContent = value + "%";
+  document.getElementById(id + "-bar").style.width =
+    value + "%";
+}
+
+function updateDashboard() {
+  updateMetric("cpu", randomPercent(15, 80));
+  updateMetric("ram", randomPercent(30, 85));
+  updateMetric("disk", randomPercent(40, 75));
+}
+
+document.getElementById("refresh")
+  .addEventListener("click", updateDashboard);
+</script>
+
+</body>
+</html>
