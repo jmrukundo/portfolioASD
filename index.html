@@ -59,7 +59,7 @@
       <div class="about-text">
         <p class="section-kicker">01 / À PROPOS</p>
         <h2>Administrer. <span class="gradient-text">Automatiser.</span><br>Superviser.</h2>
-        <p id="about-description">Après un parcours en analyse de données et en coordination d’équipes, je me spécialise dans l’administration des systèmes et le DevOps.</p>
+        <p id="about-description">Après un parcours en analyse de données et It support et en coordination d’équipes, je me spécialise dans l’administration des systèmes et le DevOps.</p>
         <div class="skill-tags" id="skill-tags"></div>
       </div>
       <div class="skills-side">
@@ -83,13 +83,80 @@
     </section>
 
     <section class="contact-panel section" id="contact">
-      <div>
-        <p class="section-kicker">03 / CONTACT</p>
-        <h2>Un stage à proposer ?<br><span class="gradient-text">Parlons-en.</span></h2>
-        <p id="contact-text">Vous proposez un stage en administration système ou DevOps ? Contactez-moi.</p>
-      </div>
-      <a class="button button-primary" id="email-link" href="mailto:contact@example.com">Envoyer un message <span>↗</span></a>
-    </section>
+
+  <div class="contact-intro">
+    <p class="section-kicker">03 / CONTACT</p>
+
+    <h2>
+      Un stage à proposer ?<br>
+      <span class="gradient-text">Parlons-en.</span>
+    </h2>
+
+    <p id="contact-text">
+      Vous proposez un stage en administration système
+      ou DevOps ? Contactez-moi.
+    </p>
+  </div>
+
+  <form
+    class="contact-form"
+    action="https://api.web3forms.com/submit"
+    method="POST"
+  >
+
+    <!-- Clé Web3Forms -->
+    <input
+      type="hidden"
+      name="access_key"
+      value="487c980e-17ce-4508-87ba-48b4fd928116"
+    >
+
+    <input
+      type="hidden"
+      name="subject"
+      value="Nouveau contact depuis mon portfolio DevOps"
+    >
+
+    <label for="contact-name">Votre nom</label>
+    <input
+      type="text"
+      id="contact-name"
+      name="name"
+      placeholder="Votre nom complet"
+      required
+    >
+
+    <label for="contact-email">Votre email</label>
+    <input
+      type="email"
+      id="contact-email"
+      name="email"
+      placeholder="votre@email.com"
+      required
+    >
+
+    <label for="contact-message">Votre message</label>
+    <textarea
+      id="contact-message"
+      name="message"
+      rows="5"
+      placeholder="Votre message..."
+      required
+    ></textarea>
+
+    <input
+      type="hidden"
+      name="redirect"
+      value="https://web3forms.com/success"
+    >
+
+    <button type="submit" class="button button-primary">
+      Envoyer mon message ↗
+    </button>
+
+  </form>
+
+</section>
   </main>
 
   <footer>
