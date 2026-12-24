@@ -8,7 +8,7 @@
 const CONFIG = {
   email: "jrukundo.jean1@gmail.com",
 
-  linkedin: "",
+  linkedin: "www.linkedin.com/in/r-vianney",
 
   phone: "+33605578039"
 };
