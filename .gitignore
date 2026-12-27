@@ -1,1 +1,6 @@
-.vscode/
+# Secrets et variables d'environnement
+.env
+
+# Environnement virtuel Python
+.venv/
+__pycache__/
