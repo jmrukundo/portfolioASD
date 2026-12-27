@@ -84,7 +84,7 @@ const projects = [
       en: "Automated monitoring of Ubuntu and Rocky Linux virtual machines on VMware: CPU, RAM, disk, systemd services and system reports."
     },
     technologies: ["Linux", "Bash", "Monitoring", "VMware"],
-    symbol: "SUI",
+    symbol: "SUIV",
     link: ""
   },
 
@@ -98,7 +98,7 @@ const projects = [
       en: "Automated hardening of Ubuntu and Rocky Linux servers in my VMware homelab: SSH security, UFW/Firewalld and Fail2ban."
     },
     technologies: ["Linux", "Bash", "SSH", "VMware"],
-    symbol: "CYB",
+    symbol: "LBSV",
     link: ""
   }
 ];
