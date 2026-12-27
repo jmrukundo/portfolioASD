@@ -49,8 +49,8 @@ const projects = [
   {
     featured: false,
     title: {
-      fr: "Infrastructure Datacenter Linux & Supervision",
-      en: "Linux Datacenter Infrastructure & Monitoring"
+      fr: "Infrastructure  Supervision",
+      en: "Linux  Infrastructure & Monitoring"
     },
     arch: "Rocky Linux S2 → journalctl / Shell MCO → Grafana + ELK",
     description: {
