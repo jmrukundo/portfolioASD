@@ -1,55 +1,106 @@
 {
   "profile": {
-    "name": "Jean Marie",
-    "intro": "Administrateur systèmes junior en formation DevOps. J’automatise, je supervise et je documente des environnements Linux et Windows.",
-    "about": "Après un parcours en analyse de données et en coordination d’équipes, je me spécialise dans l’administration des systèmes et le DevOps. Titulaire du titre TSSR, je me forme au niveau 6 et je recherche un stage pour mettre en pratique l’automatisation, la supervision et la gestion des accès.",
-    "contactText": "Vous proposez un stage en administration système ou DevOps ? Contactez-moi.",
-    "email": "contact@example.com"
+    "name": "Jean Marie Vianney",
+    "email": "jrukundo.jean1@gmail.com",
+    "linkedin": "https://linkedin.com",
+    "github": "https://github.com",
+    "phone": "+33605578039",
+    "intro": {
+      "fr": "Administrateur systèmes junior en formation DevOps. J’automatise, je supervise et je documente des environnements Linux et Windows.",
+      "en": "Junior Systems Administrator training in DevOps. I automate, monitor and document Linux and Windows environments."
+    },
+    "about": {
+      "fr": "Après un parcours en analyse de données et en coordination d’équipes, je me spécialise dans l’administration des systèmes et le DevOps. Titulaire du titre TSSR, je me forme au niveau 6 et je recherche un stage pour mettre en pratique l’automatisation, la supervision et la gestion des accès.",
+      "en": "After working in data analysis and team coordination, I am specializing in systems administration and DevOps. I hold a TSSR qualification, am training at level 6 and am seeking an internship to apply automation, monitoring and access management skills."
+    },
+    "contactText": {
+      "fr": "Vous proposez un stage en administration système ou DevOps ? Contactez-moi.",
+      "en": "Offering an internship in systems administration or DevOps? Get in touch."
+    }
   },
   "skills": [
-    { "name": "Linux (Debian, Ubuntu, Red Hat)", "level": 70 },
+    { "name": "Linux (Debian, Ubuntu, Rocky / RHEL)", "level": 75 },
     { "name": "Windows Server & Active Directory", "level": 60 },
     { "name": "Ansible & Jinja2", "level": 60 },
-    { "name": "Bash / Shell", "level": 55 },
-    { "name": "Supervision (Zabbix, Prometheus, Grafana)", "level": 55 },
-    { "name": "Python", "level": 45 },
+    { "name": "Bash / Shell Scripting", "level": 65 },
+    { "name": "Supervision (Zabbix, Prometheus, Grafana)", "level": 60 },
+    { "name": "Python & FastAPI", "level": 50 },
     { "name": "HTML, CSS & JavaScript", "level": 70 }
   ],
   "projects": [
     {
-      "title": "Générateur de playbooks Ansible",
-      "description": "Génération de playbooks Ansible à partir de données avec Python et Jinja2, pour éviter les configurations répétitives.",
-      "technologies": ["Python", "Ansible", "Jinja2"],
-      "symbol": "AUT",
+      "featured": true,
+      "symbol": "01 // MONITORING",
+      "title": {
+        "fr": "SUI — Linux Server Monitoring",
+        "en": "SUI — Linux Server Monitoring"
+      },
+      "arch": "VMware VMs (Ubuntu / Rocky) → Bash + systemd → Reports & Logs",
+      "description": {
+        "fr": "Supervision automatisée de machines virtuelles Ubuntu et Rocky Linux sous VMware : collecte CPU, RAM, disque, contrôle des services critiques systemd et génération de rapports horodatés via cron.",
+        "en": "Automated monitoring of Ubuntu and Rocky Linux VMs on VMware: CPU, RAM, disk checks, critical systemd service verification and scheduled health reports via cron."
+      },
+      "technologies": ["Linux", "Bash", "systemd", "cron", "VMware"],
       "link": "https://github.com"
     },
     {
-      "title": "Tableau de bord système",
-      "description": "Interface web synthétique pour visualiser des indicateurs système.",
-      "technologies": ["HTML", "CSS", "UI"],
-      "symbol": "SYS",
+      "featured": false,
+      "symbol": "02 // DATACENTER",
+      "title": {
+        "fr": "Infrastructure Datacenter Linux & Supervision",
+        "en": "Linux Datacenter Infrastructure & Monitoring"
+      },
+      "arch": "Rocky Linux S2 → journalctl / Shell MCO → Grafana + ELK",
+      "description": {
+        "fr": "Déploiement d'un homelab simulant un Datacenter S2 sous Rocky Linux : dashboards Grafana + ELK, scripts Shell de reprise de services et diagnostic d'incidents (Apache2, réseau, sockets).",
+        "en": "Deployment of an S2 Datacenter homelab on Rocky Linux: Grafana + ELK dashboards, Shell auto-recovery scripts and incident troubleshooting (Apache2, networking, sockets)."
+      },
+      "technologies": ["Rocky Linux", "Grafana", "ELK", "Apache2", "Support S2"],
+      "link": "https://linkedin.com"
+    },
+    {
+      "featured": false,
+      "symbol": "03 // AUTOMATION",
+      "title": {
+        "fr": "Générateur de playbooks Ansible",
+        "en": "Ansible Playbook Generator"
+      },
+      "arch": "YAML / JSON Inventory → Python + Jinja2 → Ansible Playbooks",
+      "description": {
+        "fr": "Génération automatique de playbooks Ansible à partir de modèles de données avec Python et Jinja2 pour standardiser les déploiements et éviter les configurations répétitives.",
+        "en": "Automated generation of Ansible playbooks from structured data using Python and Jinja2 to standardize deployments and eliminate repetitive configuration."
+      },
+      "technologies": ["Python", "Ansible", "Jinja2", "IaC"],
       "link": "https://github.com"
     },
     {
-      "title": "Automatisation de Sauvegardes",
-      "description": "Sauvegardes incrémentales automatisées vers un NAS via Bash, rsync et cron, avec journalisation et vérification d'intégrité.",
-      "technologies": ["Linux", "Bash", "rsync", "NAS"],
-      "symbol": "AUTBA",
+      "featured": false,
+      "symbol": "04 // BACKUP",
+      "title": {
+        "fr": "Automatisation de Sauvegardes NAS",
+        "en": "Automated NAS Backup Pipeline"
+      },
+      "arch": "Serveurs Linux → Bash + rsync (SSH) → NAS + Integrity Logs",
+      "description": {
+        "fr": "Sauvegardes incrémentales automatisées vers un NAS via Bash, rsync et cron, incluant la rotation des archives, la journalisation et la vérification d'intégrité.",
+        "en": "Automated incremental backups to a NAS using Bash, rsync and cron, featuring archive rotation, structured logging and integrity verification."
+      },
+      "technologies": ["Linux", "Bash", "rsync", "cron", "NAS"],
       "link": "https://github.com"
     },
-    
     {
-      "title": "Linux Server Monitoring",
-      "description": "Supervision automatisée de machines virtuelles Ubuntu et Rocky Linux sous VMware : CPU, RAM, disque, services systemd et rapports système.",
-      "technologies": ["Linux", "Bash", "Monitoring", "VMware"],
-      "symbol": "SUI",
-      "link": "https://github.com"
-    },
-    {
-      "title": "Linux Server Hardening",
-      "description": "Automatisation du durcissement de serveurs Ubuntu et Rocky Linux dans mon homelab VMware : sécurisation SSH, UFW/Firewalld et Fail2ban.",
-      "technologies": ["Linux", "Bash", "SSH", "VMware"],
-      "symbol": "CYB",
+      "featured": false,
+      "symbol": "05 // SECURITY",
+      "title": {
+        "fr": "Linux Server Hardening",
+        "en": "Linux Server Hardening"
+      },
+      "arch": "Ubuntu / Rocky Base → Hardening Script → SSH + Firewalld + Fail2ban",
+      "description": {
+        "fr": "Automatisation du durcissement de serveurs Ubuntu et Rocky Linux dans un homelab VMware : sécurisation SSH (clés, désactivation root), pare-feu UFW/Firewalld et protection Fail2ban.",
+        "en": "Automated hardening of Ubuntu and Rocky Linux servers in a VMware homelab: SSH lockdown, UFW/Firewalld rules and Fail2ban intrusion prevention."
+      },
+      "technologies": ["Linux", "Bash", "SSH", "Firewalld", "Fail2ban"],
       "link": "https://github.com"
     }
   ]
