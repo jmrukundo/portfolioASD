@@ -1,4 +1,5 @@
-sui-linux-server-monitoring/
+Project title: sui-linux-server-monitoring/
+Project structure 
 ├── README.md
 ├── scripts/
 │   ├── monitor.sh
