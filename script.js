@@ -626,3 +626,38 @@ document.addEventListener("DOMContentLoaded", () => {
   setLanguage(savedLanguage);
 });
 
+/* ==========================================
+   FORMULAIRE DE CONTACT
+========================================== */
+
+const contactForm = document.querySelector(".contact-form");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", async event => {
+    event.preventDefault();
+
+    const button = contactForm.querySelector('button[type="submit"]');
+    const fr = currentLanguage === "fr";
+    button.disabled = true;
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(contactForm)
+      });
+      const result = await response.json();
+
+      if (result.success) {
+        alert(fr ? "Message envoyé, merci !" : "Message sent, thank you!");
+        contactForm.reset();
+      } else {
+        alert((fr ? "Échec de l'envoi : " : "Sending failed: ") + result.message);
+      }
+    } catch (error) {
+      alert((fr ? "Erreur : " : "Error: ") + error.message);
+    } finally {
+      button.disabled = false;
+    }
+  });
+}
