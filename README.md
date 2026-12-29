@@ -31,9 +31,7 @@ flowchart TD
     C --> D
     D --> E[Health reports]
 ```
-
 ## Project Structure
-
 ```
 sui-linux-server-monitoring/
 ├── README.md
@@ -55,22 +53,14 @@ sui-linux-server-monitoring/
     ├── services_check.sh
     └── generate_report.sh
 ```
-
 ## Getting Started
-
 ```bash
 git clone <repository-url>
 cd sui-linux-server-monitoring
 chmod +x scripts/*.sh
 ./scripts/monitor.sh
 ```
-
-See [the installation guide](docs/installation.md) for configuration and scheduling.
-
 ## Skills Demonstrated
-
 Linux administration · Bash automation · systemd · VMware virtualization · Infrastructure monitoring · Troubleshooting · Reporting
-
 ## Author
-
 **Jean Marie Vianney**, DevOps / Linux System Administration
