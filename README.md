@@ -1,82 +1,76 @@
-Project title: sui-linux-server-monitoring/
-Project structure 
+
+# SUI: Linux Server Monitoring
+
+Automated health checks for Ubuntu and Rocky Linux virtual machines running on VMware, built with Bash, systemd and cron.
+
+## Objectives
+
+- Automate Linux server monitoring
+- Track system resource usage
+- Verify critical systemd services
+- Generate timestamped health reports
+- Simplify infrastructure troubleshooting
+
+## Features
+
+| Check | Description |
+|---|---|
+| CPU | Utilization and system load |
+| Memory | Used and available RAM |
+| Disk | Filesystem usage and free space |
+| Services | Status of critical systemd services |
+| Reports | Hostname, OS, resource usage, service status and timestamp |
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A[VMware] --> B[Ubuntu VM]
+    A --> C[Rocky Linux VM]
+    B --> D[Bash monitoring scripts]
+    C --> D
+    D --> E[Health reports]
+```
+
+## Project Structure
+
+```
+sui-linux-server-monitoring/
 ├── README.md
-├── scripts/
-│   ├── monitor.sh
-│   ├── cpu_check.sh
-│   ├── memory_check.sh
-│   ├── disk_check.sh
-│   ├── services_check.sh
-│   └── generate_report.sh
+├── LICENSE
+├── .gitignore
 ├── config/
 │   └── monitoring.conf.example
 ├── docs/
-│   ├── installation.md
-│   └── architecture.md
+│   ├── architecture.md
+│   └── installation.md
 ├── reports/
 │   └── sample_report.txt
 ├── screenshots/
-├── .gitignore
-└── LICENSEreadme
-SUI - Linux Server Monitoring
-Overview
-SUI is a Linux infrastructure monitoring project focused on automating system health checks across Ubuntu and Rocky Linux virtual machines.
+└── scripts/
+    ├── monitor.sh
+    ├── cpu_check.sh
+    ├── memory_check.sh
+    ├── disk_check.sh
+    ├── services_check.sh
+    └── generate_report.sh
+```
 
-The infrastructure runs in a VMware virtualization environment.
+## Getting Started
 
-Objectives
-Automate Linux server monitoring
-Monitor system resource utilization
-Check critical systemd services
-Generate system health reports
-Simplify infrastructure troubleshooting
-Infrastructure
-Virtualization Platform:
+```bash
+git clone <repository-url>
+cd sui-linux-server-monitoring
+chmod +x scripts/*.sh
+./scripts/monitor.sh
+```
 
-VMware
-Operating Systems:
+See [the installation guide](docs/installation.md) for configuration and scheduling.
 
-Ubuntu Linux
-Rocky Linux
-Technologies
-Linux
-Bash
-VMware
-systemd
-cron
-Monitoring Features
-CPU Monitoring
-Monitor CPU utilization and system load.
+## Skills Demonstrated
 
-Memory Monitoring
-Track RAM usage and available memory.
+Linux administration · Bash automation · systemd · VMware virtualization · Infrastructure monitoring · Troubleshooting · Reporting
 
-Disk Monitoring
-Check filesystem usage and storage availability.
+## Author
 
-Service Monitoring
-Verify the status of critical systemd services.
-
-Automated Reports
-Generate reports containing:
-
-Hostname
-Operating system
-CPU usage
-Memory usage
-Disk utilization
-Service status
-Monitoring timestamp
-Architecture
-VMware Infrastructure | v Linux Virtual Machines | +-- Ubuntu | +-- Rocky Linux | v Bash Monitoring Scripts | v System Health Reports
-
-Skills Demonstrated
-Linux Administration
-Bash Automation
-VMware Virtualization
-Infrastructure Monitoring
-systemd Management
-System Troubleshooting
-Reporting Automation
-Author
-Jean Marie Vianney DevOps / Linux System Administration
+**Jean Marie Vianney**, DevOps / Linux System Administration
