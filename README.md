@@ -1,5 +1,5 @@
 
-# SUI: Linux Server Monitoring
+# PROJECT NAME SUIV: Linux Server Monitoring
 
 Automated health checks for Ubuntu and Rocky Linux virtual machines running on VMware, built with Bash, systemd and cron.
 
